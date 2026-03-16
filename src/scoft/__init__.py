@@ -1,0 +1,2 @@
+"""SCoFT Lab package."""
+
